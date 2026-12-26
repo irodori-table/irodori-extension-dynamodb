@@ -1,6 +1,6 @@
 [package]
 name = "irodori-extension-dynamodb"
-version = "0.1.11"
+version = "0.1.12-alpha.1"
 publish = false
 edition = "2021"
 license = "0BSD"
@@ -24,7 +24,7 @@ name = "irodori_extension_dynamodb"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-irodori-connector-abi = { git = "https://github.com/irodori-table/irodori-kit", tag = "v0.9.6" }
+irodori-connector-abi = { git = "https://github.com/irodori-table/irodori-kit", tag = "v0.9.7-alpha.1" }
 aws-config = "1"
 aws-credential-types = "1"
 aws-sdk-dynamodb = { version = "1", default-features = false, features = ["default-https-client", "rt-tokio"] }
